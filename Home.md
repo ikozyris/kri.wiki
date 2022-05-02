@@ -1,4 +1,4 @@
-# Welcome to the Simpliest Text Editor wiki!
+# Welcome to the Simplest Text Editor wiki!
 
 # Installation Instructions
 
@@ -6,40 +6,58 @@
 
 _Precompiled executables:_ 
 <br>
-[Windows](https://github.com/ikozyris/txt-editor/raw/main/Binaries/Text-editor.exe)
+[Windows](https://github.com/ikozyris/txt-editor/raw/main/Binaries/Text-editor_0.5.exe)
 <br>
-[Debian Based Linux Distros](https://github.com/ikozyris/txt-editor/raw/main/Binaries/Text-editor.deb)
+[Debian Based Linux Distros](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor_0.4.deb)
 <br>
 [Universal binary](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor)
 
 _Source Code (Recommended)_
 <br>
-[https://github.com/ikozyris/txt-editor/releases/download/v0.4/Text-editor.c](https://github.com/ikozyris/txt-editor/releases/download/v0.4/Text-editor.c)
+https://github.com/ikozyris/txt-editor/releases/download/v0.5/Text-editor_0.5.c
 <br>
 ## Compile
  > unless you have downloaded precompiled binaries
 
 locate the folder which you have downloaded the file (Usually it is on /home/USERNAME/Downloads/) 
 <br>
-`gcc -o text-editor Downloads/Text-editor.c`
+`gcc -o text-editor Downloads/Text-editor_0.5.c`
 
 ## Run the executable
 
-### For linux
+### For Linux
 Open terminal with Ctrl+Alt+T and type;
 `./text-editor`
 ### For windows
 If you have the .exe, just double-click on the file in the file manager.
 <br>
-Else if you have the executable file you compiled or downloaded run on cmd:
+Else, if you have the executable file you compiled or downloaded run on cmd:
 <br>
 ``.\text-editor``
 ## Related images
 ![text-editor](https://user-images.githubusercontent.com/80053394/156897931-324834d1-7024-44aa-a855-96b9855807cd.png)
+![image](https://user-images.githubusercontent.com/80053394/166255958-02525f2b-4f55-4d49-b0e3-ab306c2f94c8.png)
 
 
 # Usage
 * Press 1 to read a document.
 * Press 2 to overwrite a document (replace its content).
 * Press 3 to write to the end of the last line of a document.
-* Press 4 to quit the app (exit).  
+* Press 4 to quit the app (exit). 
+
+
+### License
+
+    Text Editor
+    Copyright (C) 2021 - 2022  Ioannis Kozyris
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
