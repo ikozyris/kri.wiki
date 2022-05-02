@@ -1,5 +1,5 @@
 ----
-[Main Website](gkozyris.tk)
+[Main Website](https://gkozyris.tk)
 <br>
 [Mirror SSL Website](https://kozyweb.tk/txt-editor/)
 
