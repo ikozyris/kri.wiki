@@ -8,7 +8,7 @@ _Precompiled executables:_
 <br>
 [Windows](https://github.com/ikozyris/txt-editor/raw/main/Binaries/Text-editor_0.5.exe)
 <br>
-[Debian Based Linux Distros](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor_0.4.deb)
+[Debian Based Linux Distros](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor_0.5.deb)
 <br>
 [Universal binary](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor)
 
@@ -49,7 +49,7 @@ Else, if you have the executable file you compiled or downloaded run on cmd:
 ### License
 
     Text Editor
-    Copyright (C) 2021 - 2022  Ioannis Kozyris
+    Copyright (C) 2022  Ioannis Kozyris
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
     the Free Software Foundation, either version 3 of the License, or
