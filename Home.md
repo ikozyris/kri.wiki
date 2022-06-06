@@ -47,8 +47,6 @@ Else, if you have the executable file you compiled or downloaded run on cmd:
 
 
 ### License
-
-    Text Editor
     Copyright (C) 2022  Ioannis Kozyris
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
