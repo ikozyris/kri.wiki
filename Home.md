@@ -14,14 +14,14 @@ _Precompiled executables:_
 
 _Source Code (Recommended)_
 <br>
-https://github.com/ikozyris/txt-editor/releases/download/v0.5/Text-editor_0.5.c
+https://github.com/ikozyris/txt-editor/releases/download/v0.6/Text-editor_0.6.c
 <br>
 ## Compile
  > unless you have downloaded precompiled binaries
 
 locate the folder which you have downloaded the file (Usually it is on /home/USERNAME/Downloads/) 
 <br>
-`gcc -o text-editor Downloads/Text-editor_0.5.c`
+`gcc -o text-editor Downloads/Text-editor_0.6.c`
 
 ## Run the executable
 
@@ -34,7 +34,7 @@ If you have the .exe, just double-click on the file in the file manager.
 Else, if you have the executable file you compiled or downloaded run on cmd:
 <br>
 ``.\text-editor``
-## Related images
+## Related images (of older versions)
 ![text-editor](https://user-images.githubusercontent.com/80053394/156897931-324834d1-7024-44aa-a855-96b9855807cd.png)
 ![image](https://user-images.githubusercontent.com/80053394/166255958-02525f2b-4f55-4d49-b0e3-ab306c2f94c8.png)
 
@@ -47,7 +47,9 @@ Else, if you have the executable file you compiled or downloaded run on cmd:
 
 
 ### License
-    Copyright (C) 2022  Ioannis Kozyris
+    Copyright (C) 2022  ikozyris
+    Copyright (C) 2022  gkozyris
+
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
     the Free Software Foundation, either version 3 of the License, or
