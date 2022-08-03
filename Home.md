@@ -1,14 +1,15 @@
-# Welcome to the Simplest Text Editor wiki!
+# Welcome to the Yocto Text Editor wiki!
 
 # Installation Instructions
 
 **Download the latest release:**
-
+> Downloads might not be up-to-date
+>
 _Precompiled executables:_ 
 <br>
-[Windows](https://github.com/ikozyris/txt-editor/raw/main/Binaries/Text-editor_0.5.exe)
+[Windows](https://github.com/ikozyris/txt-editor/raw/main/Binaries/Text-editor_0.6.exe)
 <br>
-[Debian Based Linux Distros](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor_0.5.deb)
+[Debian Based Linux Distros](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor_0.6.deb)
 <br>
 [Universal binary](https://github.com/ikozyris/txt-editor/raw/main/Binaries/text-editor)
 
@@ -40,6 +41,8 @@ Else, if you have the executable file you compiled or downloaded run on cmd:
 
 
 # Usage
+> There will be some big changes with th 0.7 release
+>
 * Press 1 to read a document.
 * Press 2 to overwrite a document (replace its content).
 * Press 3 to write to the end of the last line of a document.
