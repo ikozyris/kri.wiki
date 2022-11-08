@@ -43,8 +43,10 @@ Else, if you have the executable file you compiled or downloaded run on cmd:
 
 
 # Usage
-> There will be some big changes with th 0.7 release
->
+
+`` yocto --help ``
+
+### Legacy version (pre 0.7)
 * Press 1 to read a document.
 * Press 2 to overwrite a document (replace its content).
 * Press 3 to write to the end of the last line of a document.
