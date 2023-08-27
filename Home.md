@@ -1,48 +1,44 @@
 # Welcome to the Yocto Text Editor wiki!
 
 # Installation Instructions
-
-**Download the latest release:**
-
-_Source Code (Recommended)_
-<br>
-https://github.com/ikozyris/yocto/archive/refs/tags/v0.7.2.zip
-<br>
-## Compile
- > unless you have downloaded precompiled binaries
-
-locate the folder which you have downloaded the file (Usually it is on /home/USERNAME/Downloads/) 
-<br>
+Install required dependencies
 ```
-unzip yocto-0.7.2.zip
+sudo apt install libncurses-dev g++ make
+```
+Clone the repo
+```
+git clone https://github.com/ikozyris/yocto
+cd yocto
+```
+Build and Install
+```
 make build
-sudo make install
+make install
 ```
-## Run the executable
-
-### For Linux
-Open terminal with Ctrl+Alt+T and type;
-`yocto`
-### For windows
-If you have the .exe, just double-click on the file in the file manager.
-<br>
-Else, if you have the executable file you compiled or downloaded run on cmd:
-<br>
-``.\yocto``
-
-
-
 # Usage
+Until a 0.8 stable is released (backport 0.7 stuff), there will be only one (optional) parameter: the file.
+Example:
+```
+yocto /etc/os-release
+```
+## Keybindings:
+* Save: Ctrl-S
+* Exit: Ctrl-C
+* Go to start of line: Ctrl-A
+* Go to end of line: Ctrl-E
 
-`` yocto --help ``
+### Current Bugs with visualization of newlines:
+Avoid inserting "enter" in the middle of the line. <br>
+Although it is inserted correctly inside the data structure, it is not visualized right.
+Same problem with deleting a newline.
 
-### Legacy version (pre 0.7)
+## Legacy version (pre 0.7)
 * Press 1 to read a document.
 * Press 2 to overwrite a document (replace its content).
 * Press 3 to write to the end of the last line of a document.
 * Press 4 to quit the app (exit). 
 
-### v0.7
+## v0.7.x
 The first argument (option) should be the mode <br>
 The second argument is the file example `yocto -w hello-world`
 > Warning:
