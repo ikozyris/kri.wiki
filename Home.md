@@ -15,22 +15,21 @@ Build and Install
 make build
 make install
 ```
+The binary is installed on `~/.local/bin` make sure that the directory exists and is in the $PATH.
+Alternatively, copy it to a directory which is in the path; e.g., `/usr/bin`.
+
 # Usage
-Until a 0.8 stable is released (backport 0.7 stuff), there will be only one (optional) parameter: the file.
-Example:
-```
-yocto /etc/os-release
-```
-## Keybindings:
+Until a 0.8 stable is released (backport 0.7 stuff), there will be only one (optional) parameter: the file. <br>
+Example:<br>
+`yocto /etc/os-release`
+## Basic Keybindings:
 * Save: Ctrl-S
 * Exit: Ctrl-C
 * Go to start of line: Ctrl-A
 * Go to end of line: Ctrl-E
 
-### Current Bugs with visualization of newlines:
-Avoid inserting "enter" in the middle of the line. <br>
-Although it is inserted correctly inside the data structure, it is not visualized right.
-Same problem with deleting a newline.
+You can edit them in `keybindings.h`
+
 
 ## Legacy version (pre 0.7)
 * Press 1 to read a document.
@@ -44,7 +43,8 @@ The second argument is the file example `yocto -w hello-world`
 > Warning:
 > You can only insert up to 500 characters anything more will be cut.
 
-**modes**<br>
+**modes** (from --help)<br>
+```
    -i,  --interacive        Interactive mode aka legacy                       
    -w   --write             Write to file                                     
    -r   --read              Read file                                         
@@ -55,7 +55,8 @@ The second argument is the file example `yocto -w hello-world`
    -v   --version           Output version information and exit               
 Examples:                                                                     
     yocto -sn ~/text.txt    Read text.txt without printing the lines          
-    yocto -i                Start program in interactive mode                 
+    yocto -i                Start program in interactive mode
+```
                                                                  
 
 
