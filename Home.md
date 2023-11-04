@@ -20,8 +20,11 @@ Alternatively, copy it to a directory which is in the path; e.g., `/usr/bin`.
 
 # Usage
 Until a 0.8 stable is released (backport 0.7 stuff), there will be only one (optional) parameter: the file. <br>
+If no file is specified then when trying to save with Ctrl-S, you will be asked to enter the file name.<br>
 Example:<br>
 `yocto /etc/os-release`
+
+
 ## Basic Keybindings:
 * Save: Ctrl-S
 * Exit: Ctrl-C
@@ -58,15 +61,13 @@ Examples:
     yocto -i                Start program in interactive mode
 ```
                                                                  
-
-
 ## Related images (of older versions)
-![text-editor](https://user-images.githubusercontent.com/80053394/156897931-324834d1-7024-44aa-a855-96b9855807cd.png)
-![image](https://user-images.githubusercontent.com/80053394/166255958-02525f2b-4f55-4d49-b0e3-ab306c2f94c8.png) 
+ 
+![Screenshot from 2023-07-28 21-08-18a](https://github.com/ikozyris/yocto/assets/80053394/6424927f-5dc7-49ca-8207-3afae4445447)
 
 ### License
-    Copyright (C) 2022  ikozyris
-    Copyright (C) 2022  gkozyris
+    Copyright (C) 2023  ikozyris
+    Copyright (C) 2023  gkozyris
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
