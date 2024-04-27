@@ -1,5 +1,3 @@
-# Welcome to the Yocto Text Editor wiki!
-
 # Installation Instructions
 Install required dependencies
 ```
