@@ -20,7 +20,7 @@ Alternatively, copy it to a directory which is in the path; e.g., `/usr/bin`.
 
 # Usage
 Until a 0.8 stable is released (backport 0.7 stuff), there will be only one (optional) parameter: the file. <br>
-If no file is specified then when trying to save with Ctrl-S, you will be asked to enter the file name.<br>
+If no file is specified, then when trying to save with Ctrl-S, you will be asked to enter the file name.<br>
 Example:<br>
 `yocto /etc/os-release`
 
@@ -30,53 +30,21 @@ Example:<br>
 * Exit: Ctrl-C
 * Go to start of line: Ctrl-A
 * Go to end of line: Ctrl-E
+* Enter built-in terminal: Alt-C
+* Show info: Alt-I (also command _stats_ in terminal)
 
 You can edit them in `keybindings.h`
 
+Terminal commands:
+- *resethead* Clear the header (top bar) and write "Yocto" to it
+- *usg*       Display shared memory usage (actual is lower), PID of process
+- *stats*     Show debugging info (gap, buffer size, length of line...)
+- *help*      Lists these commands
+advanced:
+- *run*       Run a command
+- *shrink*    Shrink buffers to just fit text (reduce overhead)
+- *setgap*    Change the start of gap
 
-## Legacy version (pre 0.7)
-* Press 1 to read a document.
-* Press 2 to overwrite a document (replace its content).
-* Press 3 to write to the end of the last line of a document.
-* Press 4 to quit the app (exit). 
-
-## v0.7.x
-The first argument (option) should be the mode <br>
-The second argument is the file example `yocto -w hello-world`
-> Warning:
-> You can only insert up to 500 characters anything more will be cut.
-
-**modes** (from --help)<br>
-```
-   -i,  --interacive        Interactive mode aka legacy                       
-   -w   --write             Write to file                                     
-   -r   --read              Read file                                         
-   -rl  --read-lines        Read with the line number before each line        
-   -e,  --show-ends         Display $ at end of each line                     
-   -sn  --single-number     Print total line number at the start              
-   -h   --help              Display this help and exit                        
-   -v   --version           Output version information and exit               
-Examples:                                                                     
-    yocto -sn ~/text.txt    Read text.txt without printing the lines          
-    yocto -i                Start program in interactive mode
-```
-                                                                 
-## Related images (of older versions)
- 
-![Screenshot from 2023-07-28 21-08-18a](https://github.com/ikozyris/yocto/assets/80053394/6424927f-5dc7-49ca-8207-3afae4445447)
-
-### License
-    Copyright (C) 2023  ikozyris
-    Copyright (C) 2023  gkozyris
-
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation, either version 3 of the License, or
-    (at your option) any later version.
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
-    You should have received a copy of the GNU General Public License
-    along with this program.  If not, see <https://www.gnu.org/licenses/>.
-
+## Related images
+![image](https://github.com/ikozyris/yocto/assets/80053394/c6e181cf-40d0-4139-8675-9732d83c93b5)
+![image](https://github.com/ikozyris/yocto/assets/80053394/0e674d52-4a18-4ffd-a305-17ed1e2a84f2)
