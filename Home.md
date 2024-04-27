@@ -1,3 +1,13 @@
+
+# Why use Yocto?
+Yocto is:
+1. Built for speed (see benchmarks) <br>
+  spoiler: by far the fastest
+3. The interface is nice and easy to use.
+4. Easy to understand code
+5. Source code is less than 1K lines
+Do you need anything else? Open a discussion.
+
 # Installation Instructions
 Install required dependencies
 ```
@@ -44,5 +54,7 @@ advanced:
 - *setgap*    Change the start of gap
 
 ## Related images
+Makefile on Yocto<br>
 ![image](https://github.com/ikozyris/yocto/assets/80053394/c6e181cf-40d0-4139-8675-9732d83c93b5)
+<br><br>headers/gapbuffer.hpp <br>
 ![image](https://github.com/ikozyris/yocto/assets/80053394/0e674d52-4a18-4ffd-a305-17ed1e2a84f2)
