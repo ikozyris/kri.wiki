@@ -11,7 +11,7 @@ Yocto is fast and on par with Emacs while vim and nano are much slower
 How fast can yocto move the cursor from start to end? <br>
 for 0.5 GiB: <br>
 11 ms for left to right <br>
-19 ms for right to left (see micro benchmark file) <br>
+350 ms for right to left (see micro benchmark file) <br>
 
 What about Emacs? <br>
 more than 1m for single left to right
