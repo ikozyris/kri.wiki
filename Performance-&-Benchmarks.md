@@ -14,10 +14,10 @@ for 0.5 GiB: <br>
 350 ms for right to left (see micro benchmark file) <br>
 
 What about Emacs? <br>
-more than 1m for single left to right
+more than 2m 4s for single left to right
 
-For the same buffer, yocto was able to move the buffer >1000x faster!
-Gap buffers are far superior than ropes. Ropes are like ducks, they fly, walk and swim, but slow on everthing.
+For the same buffer, yocto was able to move the buffer >400x faster!
+Gap buffers are far superior to ropes. Ropes are like ducks, they fly, walk and swim, but slow on everything.
 
 
 ***
