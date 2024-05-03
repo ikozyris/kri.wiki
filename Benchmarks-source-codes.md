@@ -19,8 +19,6 @@ int main() {
 	do {
 		for (unsigned i = 0; i < pos; ++i)
 			buffer[i] = buffer[i + gapsize];
-	if (buffer[0] != 0) {
-		perror("wtf");
 	}
 		clock_t difference = clock() - before;
 		msec = difference * 1000 / CLOCKS_PER_SEC;
