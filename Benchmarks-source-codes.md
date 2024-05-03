@@ -19,7 +19,6 @@ int main() {
 	do {
 		for (unsigned i = 0; i < pos; ++i)
 			buffer[i] = buffer[i + gapsize];
-	}
 		clock_t difference = clock() - before;
 		msec = difference * 1000 / CLOCKS_PER_SEC;
 		iterations++;
