@@ -26,10 +26,10 @@ HOW?
 The loops are vectorized and GCC converts them to hand-optimized AVX-2 `memmove()`.
 To be honest, even if they were not replaced the custom loops are only 10ms slower than `memmove()`, no difference.
 
-Side note:
-Gap buffers are superior to ropes. Ropes are like ducks, they fly, walk and swim, but stably slow on everything.
-Ropes are much more complex, only to fix the latency spikes in some edge cases, which in Yocto are negligible.
-
+Side note for anyone thiking ropes e.g. in Vim are better: <br>
+Gap buffers are superior to ropes. _Ropes are like ducks_, they fly, walk and swim, but stably slow on everything.
+Ropes are much more complex, only to fix the latency spikes in some edge cases, which in Yocto are negligible.<br>
+https://coredumped.dev/2023/08/09/text-showdown-gap-buffers-vs-ropes/
 
 ***
 
