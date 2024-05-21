@@ -44,10 +44,11 @@ Example:<br>
 You can edit them in `keybindings.h`
 
 Terminal commands:
-- *resethead* Clear the header (top bar) and write "Yocto" to it
-- *usg*       Display shared memory usage (actual is lower), PID of process
-- *stats*     Show debugging info (gap, buffer size, length of line...)
-- *help*      Lists these commands
+- *scroll*      Scroll to specific line
+- *resetheader* Clear the header (top bar) and write "Yocto" to it
+- *usage*       Display shared memory usage (actual is lower), PID of process
+- *stats*       Show debugging info (gap, buffer size, length of line...)
+- *help*        Lists these commands
 advanced:
 - *run*       Run a command
 - *shrink*    Shrink buffers to just fit text (reduce overhead)
