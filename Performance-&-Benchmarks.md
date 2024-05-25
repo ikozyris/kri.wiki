@@ -2,12 +2,13 @@ The benchmarks below test Yocto, Nano, Vim and Emacs on some common use-cases
 
 ### CPU
 How much time does it take to read 1GB?
-on a 1.3GB/s read speed disk (pcie 3):
-|      | Yocto | Nano  | Vim    | Emacs |
-|------|-------|-------|--------|-------|
-| time | 2.1s  | 1m 2s | 2m 19s | 2s    |
+On a 1.3GB/s read speed disk (PCIe 3):
+|      | Yocto | Yocto read-only | Nano  | Vim    | Emacs |
+|------|-------|-----------------|-------|--------|-------|
+| time | 2.1s  | 0.4s            | 1m 2s | 2m 19s | 2s    |
 
-Yocto is fast and on par with Emacs while vim and nano are much slower
+Yocto is fast and on par with Emacs, while vim and nano are much slower. <br>
+Since the file is quite large, it is rare to edit it. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
 
 ***
 How fast can yocto move the cursor from start to end? (only for text editors using a gap buffer) <br>
