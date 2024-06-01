@@ -8,26 +8,26 @@ On a 1.3GB/s read speed disk (PCIe 3):
 | time | 2.1s  | 0.4s            | 1m 2s | 2m 19s | 2s    |
 
 Yocto is fast and on par with Emacs, while vim and nano are much slower. <br>
-Since the file is quite large, it is rare to edit it. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
+Since the file is quite large, it is rarely edited. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
 
 ***
 How fast can yocto move the cursor from start to end? (only for text editors using a gap buffer) <br>
 for 0.5 GiB: <br>
 
 11 ms for left to right <br>
-350 ms for right to left (see micro benchmark file) <br>
+182 ms for right to left (run command `fixgap` in built-in terminal) <br>
 
 What about Emacs? <br>
 2m 4s for left to right
 1.8s for right to left
 
-For the same buffer, yocto was able to move the buffer 350x faster!
+For the same buffer, yocto was able to move the buffer in fractions of a second, >600x faster!
 
 HOW?
-The loops are vectorized and GCC converts them to hand-optimized AVX-2 `memmove()`.
-To be honest, even if they were not replaced the custom loops are only 10ms slower than `memmove()`, no difference.
+Essentially, the only thing the function which moves the gap (`mv_curs`) is a `memmove()` call, which is hand-optimized assembly,
+accelerated with vector extensions (SSE, AVX...)
 
-Side note for anyone thiking ropes e.g. in Vim are better: <br>
+Side note for anyone thinking ropes e.g. in Vim are better: <br>
 Gap buffers are superior to ropes. _Ropes are like ducks_, they fly, walk and swim, but stably slow on everything.
 Ropes are much more complex, only to fix the latency spikes in some edge cases, which in Yocto are negligible.<br>
 https://coredumped.dev/2023/08/09/text-showdown-gap-buffers-vs-ropes/
