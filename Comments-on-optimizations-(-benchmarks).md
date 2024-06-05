@@ -1,5 +1,8 @@
 # Buffer size for reading
-time in seconds for reading 2GB with fread
+time in seconds for reading 2GB with fread<br>
+Essentially, this temporary buffer is used to avoid huge latency in disk.
+In yocto the default temp buffer size is 512 KB as speed stays stable after that.
+<br><img src="https://github.com/ikozyris/yocto/assets/80053394/86e2d5be-2885-4d54-82ef-87f32b74c9b0" width="50%" align="right"></img>
 |      |  min  |  max  |
 |------|-------|-------|
 | 1B   | 3.372 | 3.564 |
@@ -17,3 +20,5 @@ time in seconds for reading 2GB with fread
 | 1MB  | 1.576 | 1.693 |
 | 2MB  | 1.568 | 1.690 |
 | 4MB  | 1.574 | 1.663 |
+
+
