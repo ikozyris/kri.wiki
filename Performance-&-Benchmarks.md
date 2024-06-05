@@ -1,4 +1,4 @@
-The benchmarks below test Yocto, Nano, Vim and Emacs on some common use-cases
+The benchmarks below test Yocto, Nano, Vim and Emacs on some common use-cases on a new mobile x86 processor.
 
 ### CPU
 How much time does it take to read 2GB?
@@ -13,18 +13,8 @@ Since the file is quite large, it is rarely edited. So using yocto with `-ro` sk
 
 ***
 How fast can yocto move the cursor from start to end (Essentially Ctrl-A + Ctrl-E + Ctrl-A)? (only for text editors using a gap buffer) <br>
-for 0.5 GB on 8GB RAM 8th gen intel mobile: <br>
 
-193 ms  (run command `fixgap` in built-in terminal) <br>
-
-What about Emacs? <br>
-2m 5s
-
-For the same buffer, yocto was able to move the buffer in fractions of a second, >600x faster!
-
-On 13th gen intel mobile with 16GB RAM: <br>
 For 1GB: <br>
-
 149 ms (yocto) <br>
 4.3s (Emacs) <br>
 
@@ -53,5 +43,5 @@ Memory usage when creating new empty file (e.g. yocto blabla.txt)
 |--------|-------|-------|-----|-------|
 | in MiB | 0.75  | 1.2   | 0.5 | 12.9  |
 
-All except Emacs have little memory usage, with vim having the least memory usage.
+All except Emacs have little memory usage, with vim has the least memory usage.
 
