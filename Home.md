@@ -6,6 +6,7 @@ Yocto is:
 3. The interface is nice and easy to use.
 4. Easy to understand code
 5. Source code is less than 1K lines
+
 Do you need anything else? Open a discussion.
 
 # Installation Instructions
@@ -38,21 +39,23 @@ Example:<br>
 * Exit: Ctrl-C
 * Go to start of line: Ctrl-A
 * Go to end of line: Ctrl-E
+* Recalculate x axis offset: Alt-U
+    * the offset is created when a UTF-8 point is inserted
 * Enter built-in terminal: Alt-C
 * Show info: Alt-I (also command _stats_ in terminal)
 
 You can edit them in `keybindings.h`
 
 Terminal commands:
-- *scroll*      Scroll to specific line
-- *resetheader* Clear the header (top bar) and write "Yocto" to it
-- *usage*       Display shared memory usage (actual is lower), PID of process
-- *stats*       Show debugging info (gap, buffer size, length of line...)
-- *help*        Lists these commands
+- **scroll**      Scroll to specific line
+- **resetheader** Clear the header (top bar) and write "Yocto" to it
+- **usage**       Display shared memory usage (more than actual), PID of process
+- **stats**       Show debugging info (gap, buffer size, length of line...)
+- **help**        Lists these commands
 advanced:
-- *run*       Run a command
-- *shrink*    Shrink buffers to just fit text (reduce overhead)
-- *setgap*    Change the start of gap
+- **run**       Run a command
+- **shrink**    Shrink buffer sizes to fit text (reduce RAM usage)
+- **setgap**    Increase the start of gap
 
 ## Related images
 Makefile on Yocto<br>
