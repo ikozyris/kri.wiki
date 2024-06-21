@@ -57,8 +57,8 @@ advanced:
 - **shrink**    Shrink buffer sizes to fit text (reduce RAM usage)
 - **setgap**    Increase the start of gap
 
-## Related images
+## images
 Makefile on Yocto<br>
-![image](https://github.com/ikozyris/yocto/assets/80053394/c6e181cf-40d0-4139-8675-9732d83c93b5)
+![image](https://github.com/ikozyris/yocto/assets/80053394/22b96fd7-e82f-430e-96d4-9e8e1522d80e)
 <br><br>headers/gapbuffer.hpp <br>
-![image](https://github.com/ikozyris/yocto/assets/80053394/0e674d52-4a18-4ffd-a305-17ed1e2a84f2)
+![image](https://github.com/ikozyris/yocto/assets/80053394/7781763c-7b75-4487-a54e-92110a2d196e)
