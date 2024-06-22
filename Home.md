@@ -11,9 +11,11 @@ Do you need anything else? Open a discussion.
 
 # Installation Instructions
 Install required dependencies
-```
-sudo apt install libncurses-dev g++ make
-```
+
+Debian: `apt install libncurses-dev make gcc git` <br>
+Arch: `pacman -S ncurses make gcc git` <br>
+Fedora: `dnf install ncurses-devel make gcc git` <br>
+
 Clone the repo
 ```
 git clone https://github.com/ikozyris/yocto
@@ -22,17 +24,15 @@ cd yocto
 Build and Install
 ```
 make build
-make install
+sudo make install
 ```
-The binary is installed on `~/.local/bin` make sure that the directory exists and is in the $PATH.
-Alternatively, copy it to a directory which is in the path; e.g., `/usr/bin`.
+The binary is installed on `/usr/bin`. <br>
+Alternatively, it can be installed to `~/.local/bin`, which does not exit in all distros.
 
 # Usage
-Until a 0.8 stable is released (backport 0.7 stuff), there will be only one (optional) parameter: the file. <br>
-If no file is specified, then when trying to save with Ctrl-S, you will be asked to enter the file name.<br>
-Example:<br>
-`yocto /etc/os-release`
-
+`yocto file -ro` Open file in read-only mode <br>
+`yocto file` Open file <br>
+`yocto` Just start, will ask for filename on save <br>
 
 ## Basic Keybindings:
 * Save: Ctrl-S
