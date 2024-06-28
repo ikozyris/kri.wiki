@@ -33,4 +33,29 @@ index b205545..9ad818e 100755
 +                       insert_c(*it, x, ch);
 +                       wmove(text_win, y, x+1);
                         break;
+diff --git a/headers/gapbuffer.hpp b/headers/gapbuffer.hpp
+index 8f796e2..6938556 100644
+--- a/headers/gapbuffer.hpp
++++ b/headers/gapbuffer.hpp
+@@ -1,7 +1,5 @@
+ #include "headers.h"
+ 
+-long signed ofx;
+-
+ #if defined(DEBUG)
+ #define gap 2
+ #define array_size 8
+@@ -143,25 +140,17 @@ void apnd_s(gap_buf &a, const char *str)
+ 
+ inline void eras(gap_buf &a)
+ {
+-       if (a[a.gps - 1] < 0) { // unicode
+-               --a.gps;
+-               --a.len;
+-               --ofx;
+-       }
+        --a.gps;
+        --a.len;
+-       
+ }
 ```
