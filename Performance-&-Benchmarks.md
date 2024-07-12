@@ -15,8 +15,8 @@ Yocto is the fastest at reading both files. The only other editor with reasonabl
 Since the files are quite large, they are rarely edited. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
 
 > Notes on benchmark:
-> The read-only mode in the other 3 text editors is not faster than normal
->
+> The read-only mode in the other 3 text editors is not faster than normal. <br>
+> In case anybody thinks that the read-only mode might be slower than less or more, these do not even read the whole file at once, and are still slower with >10s delay when trying to scroll, while all operations in yocto are instant.
 ***
 How fast can yocto move the cursor from start to end (Essentially Ctrl-A + Ctrl-E + Ctrl-A)? (only for text editors using a gap buffer) <br>
 
@@ -49,5 +49,5 @@ Memory usage when creating new empty file (e.g. yocto blabla.txt)
 |--------|-------|-------|------|------|
 | in MiB | 0.75  | 12.9  | 1.2  | 0.5  |
 
-All except Emacs have little memory usage, with vim has the least memory usage.
+All except Emacs have little memory usage, with vim using the least memory.
 
