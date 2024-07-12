@@ -21,4 +21,8 @@ In yocto the default temp buffer size is 512 KB as speed stays stable after that
 | 2MB  | 1.568 | 1.690 |
 | 4MB  | 1.574 | 1.663 |
 
-
+# Why are gap buffers so fast?
+Cache locality matters. L2 cache has 20x less latency and 10x more bandwidth [[1]](https://www.intel.com/content/www/us/en/developer/articles/technical/memory-performance-in-a-nutshell.html). <br>
+Ropes are trees, and use pointers. Cache misses increase as it is hard to predict which area of memory is the pointer going to hop to. <br>
+Gapped buffers are just an array with a movable gap. There isn't anything easier to predict than a simple loop through an array. <br>
+Also, due to the fact that arrays are contiguous in memory, vector extensions can be used to copy data (e.g. in memcpy). <br>
