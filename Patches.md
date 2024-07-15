@@ -59,3 +59,15 @@ index 8f796e2..6938556 100644
 -       
  }
 ```
+
+# Logging function
+useful for debbuging
+```cpp
+void log(const char *str)
+{
+	FILE *logfile = fopen("/tmp/yocto-log.log", "a");
+	fputs(str, logfile);
+	fclose(logfile);
+}
+```
+
