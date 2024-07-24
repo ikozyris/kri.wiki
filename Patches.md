@@ -62,10 +62,13 @@ index 8f796e2..6938556 100644
 ## Logging function
 useful for debbuging
 ```cpp
-void log(const char *str)
+void log(const char *str, ...)
 {
 	FILE *logfile = fopen("/tmp/yocto-log.log", "a");
-	fputs(str, logfile);
+	va_list args;
+	va_start(args, str);
+	vfprintf(logfile, str, args);
+	va_end(args);
 	fclose(logfile);
 }
 ```
