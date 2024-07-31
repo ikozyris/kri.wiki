@@ -6,10 +6,10 @@ The files are:
 - 2 lines 1GB each = 2GB
 - 3000 lines, 1MB each = 3GB
 
-|      | Yocto  | Yocto read-only | Emacs | Nano  | Vim   |
-|------|--------|-----------------|-------|-------|-------|
-| 2G   | 0.7s   | 0.6s            | 4.9s  | 42s   | 5m    |
-| 3G   | 1.1s   | 1s              | 3.6s  | 6.5s  | 4.3s  |
+|      | Yocto  | Emacs | Nano  | Vim   |
+|------|--------|-------|-------|-------|
+| 2G   | 0.7s   | 4.9s  | 42s   | 5m    |
+| 3G   | 1.1s   | 3.6s  | 6.5s  | 4.3s  |
 
 Yocto is the fastest at reading both files. The only other editor with reasonable performance is Emacs.<br>
 Since the files are quite large, they are rarely edited. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
