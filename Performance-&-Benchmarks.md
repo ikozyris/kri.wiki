@@ -14,16 +14,6 @@ The files are:
 Yocto is the fastest at reading both files. The only other editor with reasonable performance is Emacs.<br>
 Since the files are quite large, they are rarely edited. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
 
-> Notes on benchmark:
-> The read-only mode in the other 3 text editors is not faster than normal, in yocto it was substancially faster until [3edb996](https://github.com/ikozyris/yocto/commit/3edb996e51ca797a945e54432c5b724d84ed6c91) <br>
-> In case anybody thinks that the read-only mode might be slower than less or more, these do not even read the whole file at once, and are still slower with >10s delay when trying to scroll, while all operations in yocto are instant.
-***
-How fast can yocto move the cursor from start to end (Essentially Ctrl-A + Ctrl-E + Ctrl-A)? (only for text editors using a gap buffer) <br>
-
-For 1GB: <br>
-149 ms (yocto) <br>
-4.3s (Emacs) <br>
-
 > Side note for anyone thinking ropes e.g. in Vim are better: <br>
 > Ropes are much more complex, only to fix the latency spikes in some edge cases, which in Yocto are negligible.<br>
 > https://coredumped.dev/2023/08/09/text-showdown-gap-buffers-vs-ropes/
