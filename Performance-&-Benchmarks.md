@@ -5,14 +5,20 @@ The benchmarks below test Yocto, Nano, Vim and Emacs on some common use-cases on
 The files are:
 - 2 lines 1GB each = 2GB
 - 3000 lines, 1MB each = 3GB
+- 568078 lines, system log = 170MB
+- 332 lines, main.cpp = 8kB
 
-|      | Yocto  | Emacs | Nano  | Vim   |
-|------|--------|-------|-------|-------|
-| 2G   | 0.7s   | 4.9s  | 42s   | 5m    |
-| 3G   | 1.1s   | 3.6s  | 6.5s  | 4.3s  |
+|      | Yocto  | Emacs | Nano   | Vim   |
+|------|--------|-------|--------|-------|
+| 2G   | 0.7s   | 4.9s  | 42s    | 5m    |
+| 3G   | 1.1s   | 3.6s  | 6.5s   | 4.3s  |
+| 170M | 0.25s  | 0.67s | 0.5s   | 0.78s |
+| 8kB  | 12ms   | 0.18s | 15ms   | 0.15s |
 
-Yocto is the fastest at reading both files. The only other editor with reasonable performance is Emacs.<br>
-Since the files are quite large, they are rarely edited. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
+Yocto is the fastest at reading all files by a large margin. Interestingly, when lines are very large, vim has trouble rebalancing its tree, while other buffer-based editors are OK. The only other editor with reasonable performance is emacs.<br>
+Emacs and vim are expected to have higher startup time as they have to read their configuration file.
+
+Since some files are quite large, they are rarely edited. So using yocto with `-ro` skips the unneeded processing of the text, and saves time.
 
 > Side note for anyone thinking ropes e.g. in Vim are better: <br>
 > Ropes are much more complex, only to fix the latency spikes in some edge cases, which in Yocto are negligible.<br>
