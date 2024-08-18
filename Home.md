@@ -1,11 +1,10 @@
 
 # Why use Yocto?
 Yocto is:
-1. Built for speed (see benchmarks) <br>
+1. Built for speed (see [benchmarks](https://github.com/ikozyris/yocto/wiki/Performance-&-Benchmarks)) <br>
   spoiler: by far the fastest
 3. The interface is nice and easy to use.
 4. Easy to understand code
-5. Source code is less than 1K lines
 
 Do you need anything else? Open a discussion.
 
