@@ -1,10 +1,8 @@
-
 # Why use Yocto?
-Yocto is:
 1. Built for speed (see [benchmarks](https://github.com/ikozyris/yocto/wiki/Performance-&-Benchmarks)) <br>
   spoiler: by far the fastest
-3. The interface is nice and easy to use.
-4. Easy to understand code
+3. The interface is nice and easy to use
+4. Simple and easy to understand code encourages contributions
 
 What are the use cases for yocto?<br>
 Yocto was never built to replace your IDE, these are far more complex (and slow).
