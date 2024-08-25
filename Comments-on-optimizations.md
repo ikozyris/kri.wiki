@@ -26,3 +26,6 @@ Cache locality matters. L2 cache has ~20x less latency and ~10x more bandwidth t
 Ropes are trees, and use pointers. Cache misses increase as it is hard to predict which area of memory is the pointer going to jump to. <br>
 Gapped buffers are just an array with a movable gap. There isn't anything easier to predict than a simple loop through an array. <br>
 Also, due to the fact that arrays are contiguous in memory, vector extensions can be used to copy and process data (e.g. in memcpy) which can boost performance >3x. <br>
+
+# Bottlenecks
+Gprof shows most cpu time is spent on STL list functions such as iterator -> operator. I have tried using PLF linked list, but it couldn't work with `std::advance(it, num)`
