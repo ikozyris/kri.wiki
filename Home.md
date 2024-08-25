@@ -6,7 +6,13 @@ Yocto is:
 3. The interface is nice and easy to use.
 4. Easy to understand code
 
-Do you need anything else? Open a discussion.
+What are the use cases for yocto?<br>
+Yocto was never built to replace your IDE, these are far more complex (and slow).
+It was designed as a simple text editor for simple editing tasks such as editing a config file, or a small code change.
+One use case would be editing a file in a headless server or an embedded device where storage is precious and there is no space for complexity. Yocto is configured at compile time to avoid putting unnecessary parts (like syntax highlighting) in the binary.
+When compiled with minimum components, it can be as little as **46 kilobytes** (ed is 62kB, nano 283kB, vim.tiny 1.8MB).
+
+Do you need anything else? Open a [discussion](https://github.com/ikozyris/yocto/discussions).
 
 # Installation Instructions
 Install required dependencies
@@ -26,7 +32,7 @@ make build
 sudo make install
 ```
 The binary is installed on `/usr/bin`. <br>
-Alternatively, it can be installed to `~/.local/bin`, which does not exit in all distros.
+Alternatively, it can be installed to `~/.local/bin`, which does not exist in all distros.
 
 # Usage
 `yocto file -ro` Open file in read-only mode <br>
@@ -35,11 +41,9 @@ Alternatively, it can be installed to `~/.local/bin`, which does not exit in all
 
 ## Basic Keybindings:
 * Save: Ctrl-S
-* Exit: Ctrl-C
+* Exit: Ctrl-X
 * Go to start of line: Ctrl-A
 * Go to end of line: Ctrl-E
-* Recalculate x axis offset: Alt-U
-    * the offset is created when a UTF-8 point is inserted
 * Enter built-in terminal: Alt-C
 * Show info: Alt-I (also command _stats_ in terminal)
 
@@ -48,16 +52,15 @@ You can edit them in `keybindings.h`
 Terminal commands:
 - **scroll**      Scroll to specific line
 - **resetheader** Clear the header (top bar) and write "Yocto" to it
-- **usage**       Display shared memory usage (more than actual), PID of process
-- **stats**       Show debugging info (gap, buffer size, length of line...)
+- **usage**       Display memory usage (PSS), PID of process
+- **stats**       Show debugging and maybe useful info (buffer size, length of line, total lines...)
 - **help**        Lists these commands
 advanced:
-- **run**       Run a command
-- **shrink**    Shrink buffer sizes to fit text (reduce RAM usage)
-- **setgap**    Increase the start of gap
+- **run**       Run a command in shell
+- **shrink**    Shrink buffer sizes to just fit text (reduce RAM usage)
 
 ## images
-Makefile on Yocto<br>
-![image](https://github.com/ikozyris/yocto/assets/80053394/22b96fd7-e82f-430e-96d4-9e8e1522d80e)
+main.cpp on Yocto<br>
+![main.cpp on yocto](https://github.com/user-attachments/assets/40355c88-4061-4ee9-8e37-678846e76d7c)
 <br><br>headers/gapbuffer.hpp <br>
-![image](https://github.com/ikozyris/yocto/assets/80053394/7781763c-7b75-4487-a54e-92110a2d196e)
+![gapbuffer header file in yocto](https://github.com/ikozyris/yocto/assets/80053394/7781763c-7b75-4487-a54e-92110a2d196e)
