@@ -74,8 +74,8 @@ void log(const char *str, ...)
 ```
 
 ## Line numbering
-Line numbering is on by default (because I want it), with 3 digits, and one more for overflows (second image)
-This patch increases the digits to 5+1. Tested on commit `[7e416f0](https://github.com/ikozyris/yocto/commit/7e416f01648626b868d82db42fd5b3169f60cada)`
+Line numbering is on by default (because I like it), with 3 digits, and one more for overflows (second image)
+This patch increases the digits to 5+1. Tested on commit [`7e416f0`](https://github.com/ikozyris/yocto/commit/7e416f01648626b868d82db42fd5b3169f60cada)
 ```diff
 diff --git a/main.cpp b/main.cpp
 index 4ca1ce2..5857f57 100755
