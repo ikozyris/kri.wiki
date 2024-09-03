@@ -1,5 +1,7 @@
 # Buffer size for reading
-time in seconds for reading 2GB with fread<br>
+> This is not the algorithm used by yocto
+
+time in seconds for reading 2GB with various buffer sizes.<br>
 Essentially, this temporary buffer is used to avoid huge latency in disk.
 In yocto the default temp buffer size is 512 KiB as speed stays stable after that.
 <br><img src="https://github.com/ikozyris/yocto/assets/80053394/86e2d5be-2885-4d54-82ef-87f32b74c9b0" width="50%" align="right"></img>
@@ -28,4 +30,4 @@ Gapped buffers are just an array with a movable gap. There isn't anything easier
 Also, due to the fact that arrays are contiguous in memory, vector extensions can be used to copy and process data (e.g. in memcpy) which can boost performance >3x. <br>
 
 # Bottlenecks
-Gprof shows most cpu time is spent on STL list functions such as iterator -> operator. I have tried using PLF linked list, but it couldn't work with `std::advance(it, num)`
+Gprof shows most cpu time is spent on STL list functions such as iterator -> operator. I have tried using PLF linked list, but it couldn't move the iterator with `std::advance(it, number)`
