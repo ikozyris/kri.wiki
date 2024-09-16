@@ -47,3 +47,11 @@ Memory usage when creating new empty file (e.g. yocto blabla.txt)
 
 All except Emacs have little memory usage, with vim using the least memory.
 
+
+<br><br>
+***
+> Some other editors claim to be "high-performance", or "blazingly-fast".
+> A popular one is "Zed", a quick test revealed the lie, a fake advert.
+> Zed used >30GB and then crashed in an attempt to read the 2GB file, on the 3GB it took 47s and 5.9GB RAM usage with 10GB peak. 
+> On a more realistic use case, a 115MB log, it needed 367MB of RAM and over 3s just to read it. Seems quite slow to me.
+> Nothing is fast unless proven by benchmarks.
