@@ -47,6 +47,15 @@ Memory usage when creating new empty file (e.g. yocto blabla.txt)
 
 All except Emacs have little memory usage, with vim using the least memory.
 
+---------------------
+<br><br>
+|       | Versions  |Ubuntu 24.04 package          |
+|-------|-----------|------------------------------|
+| Yocto | 0.8-beta4 |                              |
+| Emacs | 29.3      | emacs 1:29.3+1-1ubuntu2+esm1 |
+| Nano  | 7.2       | nano 7.2-2ubuntu0.1          |
+| Vim   | 9.1       | vim 2:9.1.0016-1ubuntu7.3    |
+
 
 <br><br>
 ***
