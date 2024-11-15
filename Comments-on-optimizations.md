@@ -31,3 +31,22 @@ Also, due to the fact that arrays are contiguous in memory, vector extensions ca
 
 # Bottlenecks
 Gprof shows most cpu time is spent on STL list functions such as iterator -> operator. I have tried using PLF linked list, but it couldn't move the iterator with `std::advance(it, number)`
+
+# Binary size
+
+Syntax highlighting enabled: synt<br>
+Optimized (-Ofast,-march=native,-flto, -s): optim<br>
+Default-normal debug (no stripping, no adding -> default): ddbg<br>
+Full debug (-g): fdbg<br>
+No debug (-s): sdbg<br>
+Size (-Os, -s, -flto, ...): size<br>
+
+
+|   settings           | size |
+|----------------------|------|
+| optim + synt + sdbg  | 47k  |
+| optim + synt         | 43k  |
+| optim + ddbg         | 57k  | 
+| size                 | 35k  |
+| size + synt          | 35k  |
+| fdbg                 | 191k |
