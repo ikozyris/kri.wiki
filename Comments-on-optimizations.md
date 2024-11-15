@@ -41,12 +41,22 @@ Full debug (-g): fdbg<br>
 No debug (-s): sdbg<br>
 Size (-Os, -s, -flto, ...): size<br>
 
-
+GCC 13.2.0:
 |   settings           | size |
 |----------------------|------|
 | optim + synt + sdbg  | 47k  |
 | optim + synt         | 43k  |
-| optim + ddbg         | 57k  | 
+| optim + ddbg         | 57k  |
 | size                 | 35k  |
 | size + synt          | 35k  |
 | fdbg                 | 191k |
+
+LLVM: 18.1.3
+|   settings           | size |
+|----------------------|------|
+| optim + synt + sdbg  | 44k  |
+| optim + synt         | 40k  |
+| optim + ddbg         | 48k  |
+| size                 | 35k  |
+| size + synt          | 40k  |
+| fdbg                 | 275k |
