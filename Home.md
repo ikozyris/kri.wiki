@@ -8,7 +8,7 @@ What are the use cases for yocto?<br>
 Yocto was never built to replace your IDE, these are far more complex (and slow).
 It was designed as a simple text editor for simple editing tasks such as editing a config file, or a small code change.
 One use case would be editing a file in a headless server or an embedded device where storage is precious and there is no space for complexity. Yocto is configured at compile time to avoid putting unnecessary parts (like syntax highlighting) in the binary.
-When compiled with minimum components, it can be as little as **46 kilobytes** (ed is 62kB, nano 283kB, vim.tiny 1.8MB).
+When compiled with minimum components, it can be as little as **35 kilobytes** (ed is 62kB, nano 283kB, vim.tiny 1.8MB).
 
 Do you need anything else? Open a [discussion](https://github.com/ikozyris/yocto/discussions).
 
