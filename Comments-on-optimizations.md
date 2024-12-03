@@ -1,5 +1,5 @@
 # Buffer size for reading
-> This is not the algorithm used by yocto
+> This is not the algorithm currently used by kri, it has been replaced
 
 time in seconds for reading 2GB with various buffer sizes.<br>
 Essentially, this temporary buffer is used to avoid huge latency in disk.
