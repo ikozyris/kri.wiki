@@ -55,7 +55,7 @@ GCC 13.2.0, LLVM: 18.1.3
 
 average out of 5 runs
 
-# overlaping
+## overlapping
 
 | width | matches   | KMP   | boyer-moore |
 |-------|-----------|-------|-------------|
@@ -67,7 +67,7 @@ average out of 5 runs
 | 20    | 999999999 | 1.951 | 1.969 |
 | 20    | 0         | 1.416 | 0.849 |
 
-# non-overlapping
+## non-overlapping
 1 GB line of 0123456789 + \n
 0, a, 01, 0123456, 0123456789, 9876543210, 01234567890123456789, 98765432109876543210
 
@@ -100,7 +100,7 @@ average out of 5 runs
 |       |           |        |         |         |       |       |
 | sum   |           | 3.792  | 3.934   | 3.234   |
 
-## 1 char specialized
+### 1 char specialized
 
 **2G of 01**
 | matches | linear ch | MT ch |
