@@ -44,8 +44,8 @@ Size (-Os, -s, -flto, ...): size<br>
 GCC 13.2.0, LLVM: 18.1.3
 |   settings           | GCC  | LLVM |
 |----------------------|------|------|
-| optim + synt + sdbg  | 47k  | 44k  |
-| optim + synt         | 43k  | 40k  |
+| optim + synt + sdbg  | 43k  | 40k  |
+| optim + synt         | 47k  | 44k  |
 | optim + ddbg         | 57k  | 48k  |
 | size                 | 35k  | 35k  |
 | size + synt          | 35k  | 40k  |
