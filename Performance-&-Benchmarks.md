@@ -13,7 +13,7 @@ The files are:
 | 2G   | 0.7s   | 4.9s  | 42s    | 5m    |
 | 3G   | 1.1s   | 3.6s  | 6.5s   | 4.3s  |
 | 170M | 0.25s  | 0.67s | 0.5s   | 0.78s |
-| 8kB  | 10ms   | 0.18s | 15ms   | 0.15s |
+| 8kB  | 0.01s  | 0.18s | 0.015s | 0.15s |
 
 Kri is the fastest at reading all files by a large margin. Interestingly, when lines are very large, vim has trouble rebalancing its tree, while other buffer-based editors are OK. The only other editor with reasonable performance is emacs.<br>
 Emacs and vim are expected to have higher startup time as they have to read their configuration file.
