@@ -1,6 +1,6 @@
 The benchmarks below test kri, nano, vim and emacs on some common use-cases on a new mobile x86 processor.
 
-### CPU
+### Reading
 
 The files are:
 - 2 lines 1GB each = 2GB
