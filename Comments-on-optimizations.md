@@ -4,7 +4,7 @@
 time in seconds for reading 2GB with various buffer sizes.<br>
 Essentially, this temporary buffer is used to avoid huge latency in disk.
 In yocto the default temp buffer size is 512 KiB as speed stays stable after that.
-<br><img src="https://github.com/ikozyris/yocto/assets/80053394/86e2d5be-2885-4d54-82ef-87f32b74c9b0" width="50%" align="right"></img>
+<br><img src="https://github.com/ikozyris/kri/assets/80053394/86e2d5be-2885-4d54-82ef-87f32b74c9b0" width="50%" align="right"></img>
 |       |  min  |  max  |
 |------ |-------|-------|
 | 1B    | 3.372 | 3.564 |
@@ -50,6 +50,13 @@ GCC 13.2.0, LLVM: 18.1.3
 | size                 | 35k  | 35k  |
 | size + synt          | 35k  | 40k  |
 | fdbg                 | 191k | 275k |
+
+# Multithreaded scaling
+Search on single line.
+<br>
+<div class="row"> <img src="https://github.com/user-attachments/assets/436d39d0-9bd3-4fa0-b813-fb54a3063f8d" width="50%"></img><img src="https://github.com/user-attachments/assets/1c061e33-7ac3-4bb9-b097-810f0265fae7" width="50%"></img></div>
+<br>
+
 
 # Search benchmarks
 
