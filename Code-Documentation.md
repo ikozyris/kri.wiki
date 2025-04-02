@@ -19,4 +19,7 @@ Multibyte characters can't be cut in half as cutting occurs only on displayed ch
 > Note: currently only 2-byte multibyte characters are supported (although trivial to extend)
 
 ## Gap buffer
-TODO
+Text is typically represented as a string (an array of characters). However, in text editors the text is not constant, but there are insertions and deletions at any position in the array. In a normal dynamic array (e.g. vector) this operation too slow (O(n^2)).
+A Gap buffer is a dynamic array with a gap. This allows fast (O(1)) insertions and deletions while the cursor is before the gap, moving the gap to the cursor is O(n). Other approaches are tree-based structures, which lack cache locality.
+
+In this implementation, each line is a gap buffer, and each line is a node in a linked list. To reduce memory usage the struct is packed in 16 bytes using various optimizations as described in the [respective commit](https://github.com/ikozyris/kri/commit/4b2e6d546dde467ac3add2a78d51a69cfe3f4f11).
