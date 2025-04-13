@@ -54,7 +54,7 @@ GCC 13.2.0, LLVM: 18.1.3
 # Multithreaded scaling
 Search on single line.
 <br>
-<div class="row"> <img src="https://github.com/user-attachments/assets/436d39d0-9bd3-4fa0-b813-fb54a3063f8d" width="50%"></img><img src="https://github.com/user-attachments/assets/1c061e33-7ac3-4bb9-b097-810f0265fae7" width="50%"></img></div>
+![image](https://github.com/user-attachments/assets/24c45d82-f0ee-478b-857b-0064629fd132)
 <br>
 
 
