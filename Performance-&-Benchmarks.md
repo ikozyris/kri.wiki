@@ -9,7 +9,7 @@ Time to read file and exit in seconds.
 |------------|------|-------|------|------|
 | 1GB 1L     | 0.56 | 5.01  | 397  | 23.1 |
 | 2GB 2L     | 0.76 | 6.42  | 672  | 42.2 |
-| 3GB 1L     | 1.85 | 14.25 | TLE  | 15.1 |
+| 3GB 1L     | 1.85 | 14.25 |      | 15.1 |
 | 3GB 3KL    | 1.06 | 4.45  | 4.45 | 7.42 |
 | 400MB 200ML | 15.1 | 0.96  | 4.83 | 14.7 |
 | 4GB 1ML     | 1.83 | 5.83  | 5.89 | 11.5 | 
@@ -27,6 +27,7 @@ Emacs and vim are expected to have higher startup time as they have to read thei
 ### Memory
 Memory usage (in SI units) after completed reading the file
 
+<br><img src="https://github.com/user-attachments/assets/8ce4aa2a-74ab-4490-934e-94617ad29e40" width="50%" align="right"></img>
 | Files	      | kri   | emacs | vim   | nano |
 |-------------|-------|-------|-------|------|
 | 1GB 1L      | 1.07G | 1.05G | 1.01G | 1.0G |
@@ -38,6 +39,7 @@ Memory usage (in SI units) after completed reading the file
 | main.cpp    | 655k  | 23.1M | 5.6M  | 1.6M  |
 
 In this benchmark, we can see the architecture of each editor. Kri and nano use a different structure for each line, which is shown by the extra memory used for each line in the 200 million line benchmark. Kri has the lowest idle memory usage, just 600kB.
+
 
 ***
 For detailed search benchmarks [see this](https://github.com/ikozyris/kri/wiki/Comments-on-optimizations#search-benchmarks)
