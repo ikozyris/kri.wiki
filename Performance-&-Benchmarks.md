@@ -1,37 +1,54 @@
 The benchmarks below test kri, nano, vim and emacs on some common use-cases on a new mobile x86 processor.
 
-### Reading
+# Reading
+### Time
+Time to read file and exit in seconds.
 
-The files are:
-- 2 lines 1GB each = 2GB
-- 3000 lines, 1MB each = 3GB
-- 568078 lines, system log = 170MB
-- 332 lines, main.cpp = 8kB
+<br><img src="https://github.com/user-attachments/assets/98aae57a-6e06-4fdf-9f0e-cc5ab111b32a" width="50%" align="right"></img>
+| Files	     | kri  | emacs | vim  | nano |
+|------------|------|-------|------|------|
+| 1GB 1L     | 0.56 | 5.01  | 397  | 23.1 |
+| 2GB 2L     | 0.76 | 6.42  | 672  | 42.2 |
+| 3GB 1L     | 1.85 | 14.25 | TLE  | 15.1 |
+| 3GB 3KL    | 1.06 | 4.45  | 4.45 | 7.42 |
+| 400MB 200ML | 15.1 | 0.96  | 4.83 | 14.7 |
+| 4GB 1ML     | 1.83 | 5.83  | 5.89 | 11.5 | 
+| 13kB 366L   | 0.01 | 0.19  | 0.15 | 0.015 |
 
-|      |   kri  | emacs | nano   | vim   |
-|------|--------|-------|--------|-------|
-| 2G   | 0.7s   | 4.9s  | 42s    | ~300s |
-| 3G   | 1.1s   | 3.6s  | 6.5s   | 4.3s  |
-| 170M | 0.25s  | 0.67s | 0.5s   | 0.78s |
-| 8kB  | 0.01s  | 0.18s | 0.015s | 0.15s |
 
-Kri is the fastest at reading all files by a large margin. Interestingly, when lines are very large, vim has trouble rebalancing its tree, while other buffer-based editors are OK. The only other editor with reasonable performance is emacs.<br>
+
+Kri is the fastest at reading all files by a large margin except from the file with 200 million lines. Interestingly, when lines are very large, vim has trouble rebalancing its tree (memory peaks much higher and then very slowly decreases), while other buffer-based editors are OK. The only other editor with reasonable performance is emacs.<br>
 Emacs and vim are expected to have higher startup time as they have to read their configuration file.
 
 > Side note for anyone thinking ropes e.g. in Vim are better: <br>
 > Ropes are much more complex, only to fix the latency spikes in some edge cases, which in Yocto are negligible.<br>
 > https://coredumped.dev/2023/08/09/text-showdown-gap-buffers-vs-ropes/
 
+### Memory
+Memory usage (in SI units) after completed reading the file
+
+| Files	      | kri   | emacs | vim   | nano |
+|-------------|-------|-------|-------|------|
+| 1GB 1L      | 1.07G | 1.05G | 1.01G | 1.0G |
+| 2GB 2L      | 2.10G | 2.05G | 2.01G | 2.0G |
+| 3GB 1L      | 4.29G | 3.05G |       | 3.0G  |
+| 3GB 3KL     | 3.01G | 3.05G | 3.4G  | 3.01G |
+| 400MB 200ML | 21.4G | 452M  | 1.3G  | 19.2G |
+| 4GB 1ML     | 4.18G | 4.05G | 4.2G  | 4.08G | 
+| main.cpp    | 655k  | 23.1M | 5.6M  | 1.6M  |
+
+In this benchmark, we can see the architecture of each editor. Kri and nano use a different structure for each line, which is shown by the extra memory used for each line in the 200 million line benchmark. Kri has the lowest idle memory usage, just 600kB.
+
 ***
-RAM usage and searching performance is WIP, for detailed search benchmarks [see this](https://github.com/ikozyris/kri/wiki/Comments-on-optimizations#search-benchmarks)
+For detailed search benchmarks [see this](https://github.com/ikozyris/kri/wiki/Comments-on-optimizations#search-benchmarks)
 ***
 <br><br>
 |       | Versions  | Ubuntu 24.04 package         |
 |-------|-----------|------------------------------|
-| kri   | 0.8-beta4 |                              |
+| kri   | 0.8.2     |                              |
 | emacs | 29.3      | emacs 1:29.3+1-1ubuntu2+esm1 |
 | nano  | 7.2       | nano 7.2-2ubuntu0.1          |
-| vim   | 9.1       | vim 2:9.1.0016-1ubuntu7.3    |
+| vim   | 9.1       | vim 2:9.1.0016-1ubuntu7.8    |
 
 
 <br><br>
