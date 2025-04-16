@@ -38,7 +38,7 @@ Memory usage (in SI units) after completed reading the file
 | 4GB 1ML     | 4.18G | 4.05G | 4.2G  | 4.08G | 
 | main.cpp    | 655k  | 23.1M | 5.6M  | 1.6M  |
 
-In this benchmark, we can see the architecture of each editor. Kri and nano use a different structure for each line, which is shown by the extra memory used for each line in the 200 million line benchmark. Kri has the lowest idle memory usage, just 600kB.
+In this benchmark, we can see the architecture of each editor. Kri and nano use a different structure for each line, which is shown by the extra memory used for each line in the 200 million line benchmark. Kri has the lowest idle memory usage, just 600kB. While here we only see the final memory usage, vim peaks much higher (4GB in the 1st test), other editors don't resize after reading.
 
 
 ***
