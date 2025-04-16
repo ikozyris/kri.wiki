@@ -4,7 +4,7 @@ The benchmarks below test kri, nano, vim and emacs on some common use-cases on a
 ### Time
 Time to read file and exit in seconds.
 
-<br><img src="https://github.com/user-attachments/assets/98aae57a-6e06-4fdf-9f0e-cc5ab111b32a" width="50%" align="right"></img>
+<br><img src="https://github.com/user-attachments/assets/6658aa0a-8db1-4555-b1b3-3193f087021a" width="50%" align="right"></img>
 | Files	     | kri  | emacs | vim  | nano |
 |------------|------|-------|------|------|
 | 1GB 1L     | 0.56 | 5.01  | 397  | 23.1 |
@@ -27,7 +27,7 @@ Emacs and vim are expected to have higher startup time as they have to read thei
 ### Memory
 Memory usage (in SI units) after completed reading the file
 
-<br><img src="https://github.com/user-attachments/assets/8ce4aa2a-74ab-4490-934e-94617ad29e40" width="50%" align="right"></img>
+<br><img src="https://github.com/user-attachments/assets/a8ba2076-4a82-4060-86bd-bc9e52cacc96" width="50%" align="right"></img>
 | Files	      | kri   | emacs | vim   | nano |
 |-------------|-------|-------|-------|------|
 | 1GB 1L      | 1.07G | 1.05G | 1.01G | 1.0G |
