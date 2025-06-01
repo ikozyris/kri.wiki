@@ -13,6 +13,7 @@ When compiled with minimum components, it can be as little as **35 kilobytes** (
 Do you need anything else? Open a [discussion](https://github.com/ikozyris/yocto/discussions).
 
 # Installation Instructions
+## Build from source
 Install required dependencies
 
 Debian: `apt install libncurses-dev make gcc git` <br>
@@ -31,6 +32,19 @@ sudo make install
 ```
 The binary is installed on `/usr/bin`. <br>
 Alternatively, it can be installed to `~/.local/bin`, which does not exist in all distros.
+
+## AUR Package
+If you have yay installed:
+```
+yay -S kri
+```
+
+Or else:
+```
+git clone https://aur.archlinux.org/kri.git
+cd kri
+makepkg -si
+```
 
 # Usage
 `kri file -ro` Open file in read-only mode <br>
