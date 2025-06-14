@@ -22,54 +22,54 @@ Fedora: `dnf install ncurses-devel make gcc git` <br>
 
 Clone the repo
 ```
-git clone https://github.com/ikozyris/yocto
-cd yocto
+git clone https://github.com/ikozyris/kri.git
+cd kri
 ```
 Build and Install
 ```
 make build
 sudo make install
 ```
-The binary is installed on `/usr/bin`. <br>
-Alternatively, it can be installed to `~/.local/bin`, which does not exist in all distros.
+The binary is installed by default on `/usr/bin`, but it is configurable in the (see `PATHT` variable in the Makefile)
 
-## AUR Package
-If you have yay installed:
-```
-yay -S kri
-```
+------
 
-Or else:
-```
-git clone https://aur.archlinux.org/kri.git
-cd kri
-makepkg -si
-```
+There is a also an [AUR package](https://aur.archlinux.org/packages/kri/) which is prefered for automatic updates.
+
 
 # Usage
 `kri file -ro` Open file in read-only mode <br>
 `kri file` Open file <br>
 `kri` Just start, will ask for filename on save <br>
 
-## Basic Keybindings:
-* Save: Ctrl-S
-* Exit: Ctrl-X
-* Go to start of line: Ctrl-A
-* Go to end of line: Ctrl-E
-* Enter built-in terminal: Alt-C
-* Show info: Alt-I (also command _stats_ in terminal)
+### Keybindings
+```
+Save:			Ctrl-S
+Exit:			Ctrl-X
+Go to start of line:	Ctrl-A
+Go to end of line:	Ctrl-E
+Built-in terminal:	Alt-C
+Delete line:		Ctrl-K
+Open other file:	Alt-R
+Previous/Next word	Shift + Left/Right arrow
+Show debbuging info:	Alt-I (also command stats in built-in terminal)
+```
 
-You can edit them in `keybindings.h`
+### Built-in terminal commands
+```
+scroll		Scroll to line
+suspend	Suspend and wait for signal
+find		Find string, takes 2 parameters, can be combined
+	 	2 other prompts follow asking for old and new string
+		  find <str> \n \n -> highlight on all lines
+		  find <str> \n 0-10 c -> count on lines [0-10]
+replace 	Replace string, 2 parameters from, to (default 0, max)
+		  replace \n <str1> \n <str2> -> replace all str1 with str2
+		  replace 0 20 \n <str1> \n <str2> \n -> in range [0,20]
+		  replace_thi \n <str1> \n <str> -> only in current line
+help		List commands
 
-Terminal commands:
-- **scroll**      Scroll to specific line
-- **resetheader** Clear the header (top bar) and write "kti" to it
-- **usage**       Display memory usage (PSS), PID of process
-- **stats**       Show debugging and maybe useful info (buffer size, length of line, total lines...)
-- **help**        Lists these commands
-advanced:
-- **run**       Run a command in shell
-- **shrink**    Shrink buffer sizes to just fit text (reduce RAM usage)
+```
 
 ## images
 main.cpp on kri<br>
