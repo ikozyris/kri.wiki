@@ -1,5 +1,9 @@
 The benchmarks below test kri, nano, vim and emacs on some common use-cases on a new mobile x86 processor.
 
+> [!NOTE]
+> The newer 0.9 release brings significant performance improvements (especially for short and many lines)
+> This is due to the new [unrolled merged list](https://github.com/ikozyris/kri/pull/31)
+
 # Reading
 ### Time
 Time to read file and exit in seconds.
