@@ -1,8 +1,8 @@
 The benchmarks below test kri, nano, vim and emacs on some common use-cases on a new mobile x86 processor.
 
 > [!NOTE]
-> The newer 0.9 release brings significant performance improvements (especially for short and many lines)
-> This is due to the new [unrolled merged list](https://github.com/ikozyris/kri/pull/31)
+> The newer 0.9 release brings significant performance improvements (especially for short and many lines),
+> due to the new [unrolled merged list](https://github.com/ikozyris/kri/pull/31)
 
 # Reading
 ### Time
@@ -49,11 +49,12 @@ In this benchmark, we can see the architecture of each editor. Kri and nano use 
 
 <br><img src="https://github.com/user-attachments/assets/571fe70d-3d3a-464d-ae9c-c6b98a2bd3af" width="50%" align="right"></img>
 Time to finish the following editing tasks.
-Task 1: go to EOL, left arrow, write the character 'a' (in the 1GB 1L file)
-Task 2: append 11 times the full GNU GPL v3 license plain text in empty file (390kB)
-Task 3: insert newline in the 400MB-200ML
-Task 4: go to the line 100 million and insert 'a'
-Task 5: merge the 2 lines in 2GB-2L
+
+- Task 1: go to EOL, left arrow, write the character 'a' (in the 1GB 1L file)
+- Task 2: append 11 times the full GNU GPL v3 license plain text in empty file (390kB)
+- Task 3: insert newline in the 400MB-200ML
+- Task 4: go to the line 100 million and insert 'a'
+- Task 5: merge the 2 lines in 2GB-2L
 
 | Tasks	| kri  | emacs | vim  | nano |
 |-------|------|-------|------|------|
