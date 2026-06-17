@@ -1,5 +1,5 @@
 The benchmarks below test various text editors as a reference to showcase kri's performance on some demanding workloads.
-All tests where ran 5 times on xterm.
+All tests where ran 5 times on foot terminal.
 
 |       | Versions  | Ubuntu 24.04 package         |
 |-------|-----------|------------------------------|
@@ -231,11 +231,11 @@ Tasks:
 
 | tasks | micro | helix | ms-edit | kri 9 |
 |-------|-------|-------|---------|-------|
-| 1     | 265*  | 6.75  | 1.42    | 1.04  |
-| 2     | >300  | >300  | >300    | 2.48  |
-| 3     | 46.1  | >300* | 1.26    | 0.95  |
-| 4     | 278   | >300  | 16.4    | 3.03  |
-| 5     | 19.66	| 11.75	| 1.74	  | 0.45  |
+| 1     | 265*  | 6.75  | 1.42    |**1.04**|
+| 2     | >300  | >300  | >300    |**2.48**|
+| 3     | 46.1  | >300* | 1.26    |**0.95**|
+| 4     | 278   | >300  | 16.4    |**3.03**|
+| 5     | 19.66	| 11.75	| 1.74	  |**0.45**|
 
 Micro: It reads asynchronously as after it shows the text and accepts keystrokes, it continues to fully use 1 thread , prints asynchronously and every operation is slow, but it can exit instantly.
 *The time written is until it fully reads the file, as micro can print the text and do operations (on a second thread) after ~5s but has not completed reading as it continues to use 100% cpu (1 thread) without any input.
@@ -245,7 +245,7 @@ Helix: loads the 3GB-3KL file in ~4s and takes 1.8 seconds to exit as it is very
 *Like micro, it also reads asynchronously, but it only becomes apparent in the 2GB-2L benchmark, where it prints both lines after 60s, but continues to fully use a single thread. Unlike micro, it does not use a second thread for operations after it prints the lines, and thus cannot respond to inputs while reading.
  
 
-Microsoft edit: It's fast (still slower than kri though) at reading but not at anything else, it presumably uses very simple data structures, so it can copy data fast, but its algorithms are not fast, as it has high insertion latency.
+Microsoft edit: It's fast (still slower than kri) at reading but not at anything else, it presumably uses very simple data structures, so it can copy data fast, but its algorithms are not fast, as it has high insertion latency.
 
 Note: these tests were conducted on the latest versions as of April 15 2026.
 
