@@ -126,19 +126,19 @@ Time to finish the following editing tasks.
 
 Note: I don't use a geometric mean here since the results are all over
 
-**Task 1 (Edit in 1GB line):**
+**Task 1** (Edit in 1GB line): <br>
 Vim/neovim take >300s here because editing inside this large line triggers heavy re-indexing and balancing of their internal rope trees. Nano (64.7s) and mcedit (90s) also struggle. kri (2.91s) uses a gap buffer, making character insertions at the cursor extremely cheap even inside a 1GB line.
 
-**Task 2 (Append license 11 times):**
+**Task 2** (Append license 11 times): <br>
 The editors marked with `-` interface directly with the system clipboard, making their time instant but invalid for this test. For the editors that read the input stream character-by-character, kri 9 is the fastest (1.57s) due to efficient bulk writes, while emacs (7.75s) and mcedit (8.53s) have higher overhead.
 
-**Task 2.5 (External device typing):**
+**Task 2.5** (External device typing): <br>
 This simulates real-time character-by-character hardware typing. kri's low-overhead input handling and display updates keep it at 0.45s. Emacs takes 5.42s due to redrawing the screen and re-evaluating layout on every single keystroke.
 
-**Task 3 (Edit at line 100M):**
+**Task 3** (Edit at line 100M): <br>
 Vim and neovim are instant (0.01s) here because they use ropes, allowing fast pointer-based jumps to arbitrary lines in memory. kri 8 (12.4s) and emacs (12.6s) both have to traverse their linked structures to find line 100M. However, kri 9's new unrolled merged list makes traversing lines extremely fast, dropping the time to 0.03s, which is practically instant.
 
-**Task 4 (Merge two 1GB lines):**
+**Task 4** (Merge two 1GB lines): <br>
 Vim and neovim are extremely slow (369s and 165s) because they reallocate and copy the massive line structure. kri 8 and 9 handle this in ~2.8s by simply updating the unrolled list node pointers and avoiding huge buffer reallocations and copies.
 
 
