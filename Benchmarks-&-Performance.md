@@ -15,8 +15,8 @@ All tests where ran 5 times on foot terminal.
 
 > [!NOTE]
 > I cannot include every terminal text editor, so I only benchmarked the popular ones.
-> Note that there is not point in benchmarking GUI editors or IDEs as they have a lot of latency and overhead.
-> There are many editors claiming to be "high-performance", or "blazingly-fast" but don't have any benchmarks. Scroll to the end for a some limited benchmarks I did to verify their inefficiencies and false promises.
+> There is no point in benchmarking GUI editors or IDEs as they have a lot of latency and overhead.
+> There are many editors claiming to be "high-performance", or "blazingly-fast" but don't cite any benchmarks. Scroll to the end for some limited benchmarks I did to verify their inefficiencies and false promises.
 
 # Reading
 ### Time
@@ -238,7 +238,7 @@ Tasks:
 | 5     | 19.66	| 11.75	| 1.74	  |**0.45**|
 
 Micro: It reads asynchronously as after it shows the text and accepts keystrokes, it continues to fully use 1 thread , prints asynchronously and every operation is slow, but it can exit instantly.
-*The time written is until it fully reads the file, as micro can print the text and do operations (on a second thread) after ~5s but has not completed reading as it continues to use 100% cpu (1 thread) without any input.
+*The time written is until it fully reads the file, as micro can print the text and do operations (on a second thread) after ~5s but has not completed reading as it continues to use 100% if 1 CPU thread without any input.
 
 
 Helix: loads the 3GB-3KL file in ~4s and takes 1.8 seconds to exit as it is very slow at reading commands or doing any operation. It takes multiple second to even read the `:q\n`. 
@@ -257,4 +257,4 @@ For editing benchmarks the total CPU time is used except for asynchronous/multi-
 
 To type the full GNU GPL v3 license 4 times, I use a second device to act as a keyboard to send keystrokes to the program. The terminal is foot since it is fast with a 80x24 size for all editors. The external device sent the whole text in 25s averaging ~1300 actual characters per seconds (not just keystrokes).
 
-Ripgrep's time is verified from both time and its builting counter which does not impact its performance.  `time rg --stats -F "0" microbench/benchmarks/3G-3KL -q`.
+Ripgrep's time is verified from both time and its builtin counter which does not impact its performance.  `time rg --stats -F "0" microbench/benchmarks/3G-3KL -q`.
